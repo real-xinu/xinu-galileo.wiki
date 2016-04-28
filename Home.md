@@ -1,0 +1,9 @@
+Welcome to the Xinu development wiki. This wiki is designed to serve as a reference to Xinu developers.
+
+If you are looking for information about the development team's current projects, [[click here|current-projects]].
+
+If you are looking for reference information regarding the files and functions within the Xinu code base, [[click here|xinu-docs]].
+
+A set of example programs that showcase Xinu's various features can be found [[here|xinu-examples]].
+
+If you are a Xinu user looking for setup instructions, you can find more information on the [official Xinu website](http://www.xinu.cs.purdue.edu/).
