@@ -2,7 +2,7 @@ From this page you can find concise documentation about each file and function i
 
 The documentation regarding the files is intentionally brief; since the Xinu code base is very well-commented, most necessary information can be found within the files themselves.
 
-Please note that this page only contains documentation about files and functions that are present within the master branch of the Xinu codebase. For documentation about project-specific code(for example, ssh.h or pthread_wrapper.h), visit the [[projects page|xinu-projects]] of the Xinu wiki.
+Please note that this page only contains documentation about files and functions that are present within the master branch of the Xinu codebase. For documentation about project-specific code(for example, ssh.h or pthread_wrapper.h), visit the [[projects page|Current-Projects]] of the Xinu wiki.
 
 ## Files
 #### arp.h
