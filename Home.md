@@ -2,7 +2,7 @@ Welcome to the Xinu development wiki. This wiki is designed to serve as a refere
 
 If you are looking for information about the development team's current projects, [[click here|current-projects]].
 
-If you are looking for reference information regarding the files and functions within the Xinu code base, [[click here|xinu-docs]].
+If you are looking for reference information regarding the files and functions within the Xinu code base, [[click here|Xinu-Documentation]].
 
 A set of example programs that showcase Xinu's various features can be found [[here|xinu-examples]].
 
