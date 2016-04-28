@@ -1,4 +1,4 @@
-Welcome to the Xinu development wiki. This wiki is designed to serve as a reference to Xinu developers.
+Welcome to the Xinu development wiki. This wiki is designed to serve as a reference to Xinu developers. This wiki is a work-in-progress; if you see a missing or incomplete page, check back later or feel free to add it yourself.
 
 If you are looking for information about the development team's current projects, [[click here|current-projects]].
 
