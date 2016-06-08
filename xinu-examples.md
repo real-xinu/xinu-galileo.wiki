@@ -4,7 +4,8 @@ Below you will find a list of example main() functions that demonstrate the vari
 
 Based on an example from the textbook, this simple program showcases how to protect concurrent access to a global variable using semaphores. It should print incrementing values of _n_ in order from 0 through 9.
 
-`/*  main.c  - main */
+```
+/*  main.c  - main */
 
 #include <xinu.h>
 #include <math.h>
@@ -59,4 +60,4 @@ void cons2(sid32 consumed, sid32 produced) {
     signal(consumed);
   }
 }
-`
+```
