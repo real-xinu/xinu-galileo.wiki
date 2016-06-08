@@ -108,3 +108,7 @@ Defines types, constants and system calls used throughout the Xinu kernel. Curio
 #### xinu.h
 
 ## Functions
+
+#### recvclr
+
+Clears the incoming message and returns the message if there is a message waiting. The _recvclr_ function is a non-blocking version of the _receive_ function.
