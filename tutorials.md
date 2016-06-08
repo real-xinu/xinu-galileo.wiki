@@ -5,9 +5,7 @@ Anyone can clone a copy of the Xinu source code from the Github page. However, r
 **Note:** This tutorial assumes that you are affiliated with Purdue University and that you have a valid computer account within the Purdue Computer Science department.
 
 1. First, you must add the `/p/xinu/bin` path to your PATH environment variable. To do so, open your `~/.bashrc` file in any editor you choose and add the following line to the end of the file:
-`export PATH=${PATH}:/p/xinu/bin`
-
-This change will not take effect until your next login. To force the change to take effect immediately, run `source ~/.bashrc`.
+`export PATH=${PATH}:/p/xinu/bin`. This change will not take effect until your next login. To force the change to take effect immediately, run `source ~/.bashrc`.
 
 2. Once you have made changes to the Xinu code that you would like to test, you must compile Xinu. To do this, navigate to the _compile_ directory within the Xinu project directory and run `make`. If there are no errors, Make will produce a file called _xinu_. This is your Xinu image.
 
