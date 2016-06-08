@@ -18,3 +18,5 @@ Anyone can clone a copy of the Xinu source code from the Github page. However, r
 6. Once your Xinu image has been downloaded, escape to the command prompt again by typing `(control-space)`. From there, type `p`. This will powercycle the machine.
 
 7. Wait for the backend machine to reboot. Do not press any keys during this process. Once the backend machine reboots, it will begin running your Xinu image.
+
+8. When you have finished running Xinu, type `(control-spacebar)` to escape to the console, and then type `q` to quit. This is an important step because it frees up the backend machine for others to use in the future.
