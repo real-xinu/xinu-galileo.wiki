@@ -6,4 +6,6 @@ If you are looking for reference information regarding the files and functions w
 
 A set of example programs that showcase Xinu's various features can be found [[here|xinu-examples]].
 
+We have created a few tutorials that serve as a reference for the Xinu developer. [[Click here|tutorials]] to view them.
+
 If you are a Xinu user looking for setup instructions, you can find more information on the [official Xinu website](http://www.xinu.cs.purdue.edu/).
