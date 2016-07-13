@@ -20,3 +20,20 @@ Anyone can clone a copy of the Xinu source code from the Github page. However, r
 7. Wait for the backend machine to reboot. Do not press any keys during this process. Once the backend machine reboots, it will begin running your Xinu image.
 
 8. When you have finished running Xinu, type `(control-spacebar)` to escape to the console, and then type `q` to quit. This is an important step because it frees up the backend machine for others to use in the future.
+
+##How To Setup Xinu on VirtualBox
+
+1. Create a new VM with the following attributes:
+Name: Xinu
+Type: Other
+Version: Other
+Memory: 256 MB
+Create Virtual Hard Drive -> VMDK -> Fixed Size -> 1 GB
+
+2. Create a serial device in the created VM:
+VM -> Settings ­-> Serial Port -> Port1 
+Enable Serial Port 
+Port Mode: Host Pipe 
+Create Pipe(check) 
+Port/File Path: Path to a pipe file(file doesn’t need to be existing, it’ll be created)
+
