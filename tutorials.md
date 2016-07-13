@@ -26,16 +26,25 @@ Anyone can clone a copy of the Xinu source code from the Github page. However, r
 1. Create a new VM with the following attributes:
 
 Name: Xinu
+
 Type: Other
+
 Version: Other
+
 Memory: 256 MB
+
 Create Virtual Hard Drive -> VMDK -> Fixed Size -> 1 GB
+
 
 2. Create a serial device in the created VM:
 
-VM -> Settings ­-> Serial Port -> Port1 
-Enable Serial Port 
-Port Mode: Host Pipe 
-Create Pipe(check) 
-Port/File Path: Path to a pipe file(file doesn’t need to be existing, it’ll be created)
+a. VM -> Settings ­-> Serial Port -> Port1 
+
+b. Enable Serial Port 
+
+c. Port Mode: Host Pipe 
+
+d. Create Pipe(check) 
+
+e. Port/File Path: Path to a pipe file(file doesn’t need to be existing, it’ll be created)
 
