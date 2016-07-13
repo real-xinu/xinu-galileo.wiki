@@ -38,13 +38,13 @@ Create Virtual Hard Drive -> VMDK -> Fixed Size -> 1 GB
 
 2. Create a serial device in the created VM:
 
-a. VM -> Settings ­-> Serial Port -> Port1 
+VM -> Settings ­-> Serial Port -> Port1 
 
-b. Enable Serial Port 
+Enable Serial Port 
 
-c. Port Mode: Host Pipe 
+Port Mode: Host Pipe 
 
-d. Create Pipe(check) 
+Create Pipe(check) 
 
-e. Port/File Path: Path to a pipe file(file doesn’t need to be existing, it’ll be created)
+Port/File Path: Path to a pipe file(file doesn’t need to be existing, it’ll be created)
 
