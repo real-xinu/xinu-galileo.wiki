@@ -23,20 +23,11 @@ Anyone can clone a copy of the Xinu source code from the Github page. However, r
 
 ##How To Setup Xinu on VirtualBox
 
-1. Create a new VM with the following attributes:
-
-Name: Xinu
-
-Type: Other
-
-Version: Other
-
-Memory: 256 MB
-
-Create Virtual Hard Drive -> VMDK -> Fixed Size -> 1 GB
+1. Create a new VM named Xinu, with type and version set to "other," 256 MB of memory, and a VMDK fixed state virtual hard drive of size 1 GB.
 
 
-2. Create a serial device in the created VM:
+
+2. Create a serial device in the created VM by navigating to VM -> Settings -> Serial Port -> Port1.
 
 VM -> Settings ­-> Serial Port -> Port1 
 
